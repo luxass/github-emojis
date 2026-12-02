@@ -10,8 +10,8 @@ catalogs:
     publint: 0.3.25
     tsdown: 0.23.7
     typescript: 7.0.2
-    oxfmt: 0.77.0
-    oxlint: 1.92.0
+    oxfmt: 0.80.0
+    oxlint: 1.95.0
     oxlint-tsgolint: 7.0.2008
     zod: 4.6.7
     vitest: 5.1.0
