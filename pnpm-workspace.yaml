@@ -8,7 +8,7 @@ blockExoticSubdeps: true
 catalogs:
   dev:
     publint: 0.3.25
-    tsdown: 0.23.10
+    tsdown: 0.23.11
     typescript: 7.1.2
     oxfmt: 0.80.0
     oxlint: 1.95.0
