@@ -74,7 +74,7 @@ jobs:
             }
 
       - name: create pull request
-        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        uses: peter-evans/create-pull-request@ed93a59139395e0bda6bede05b747788823fdab4 # v8.1.7
         if: ${{ github.event.inputs.dry-run != 'true' && steps.emoji_changes.outputs.changes == 'true' }}
         with:
           commit-message: "chore: updated emojis"
